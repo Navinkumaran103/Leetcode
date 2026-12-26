@@ -1,17 +1,17 @@
 class Solution:
     def strStr(self, haystack: str, needle: str) -> int:
-        return(haystack.find(needle))
-        # x=len(needle)
-        # n=0
-        # while(haystack):
-        #     word=haystack[0:x]
-        #     if(needle==word):
-        #         return n
-        #         break;
-        #     else:
-        #         haystack=haystack[x:]
-        #         n=x
+        
+        x=len(needle)
+        n=0
+        while(len(haystack)>=x):
+            word=haystack[0:x]
+            if(needle==word):
+                return n
                 
-        # return -1
+            else:
+                haystack=haystack[1:]
+                n+=1
+                
+        return -1
                  
         
